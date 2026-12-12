@@ -21,7 +21,7 @@
     "@talentradar/shared": "workspace:*",
     "express": "5.3.0",
     "helmet": "8.3.0",
-    "mongodb": "7.7.0",
+    "mongodb": "7.9.0",
     "papaparse": "5.7.0",
     "pdfjs-dist": "6.4.299",
     "yauzl": "3.4.0",
